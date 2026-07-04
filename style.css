@@ -1,0 +1,160 @@
+body{
+
+    margin:0;
+
+    font-family:Arial;
+
+    background:#243447;
+
+    color:white;
+
+}
+
+h1{
+
+    text-align:center;
+
+}
+
+#gameContainer{
+
+    display:flex;
+
+    height:85vh;
+
+}
+
+#leftPanel{
+
+    width:20%;
+
+    background:#30475e;
+
+    padding:20px;
+
+}
+
+#middlePanel{
+
+    width:60%;
+
+    padding:20px;
+
+}
+
+#rightPanel{
+
+    width:20%;
+
+    background:#30475e;
+
+    padding:20px;
+
+}
+
+button{
+
+    width:100%;
+
+    margin-top:10px;
+
+    padding:10px;
+
+    font-size:16px;
+
+    cursor:pointer;
+
+}
+
+.card{
+
+    background:white;
+
+    color:black;
+
+    padding:12px;
+
+    margin:8px;
+
+    border-radius:8px;
+
+}
+
+.playerBox{
+
+    background:#415a77;
+
+    padding:10px;
+
+    margin:10px 0;
+
+    border-radius:8px;
+
+}
+
+#draftArea{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-bottom:20px;
+}
+
+.card{
+    width:120px;
+    border:2px solid black;
+    border-radius:10px;
+    padding:10px;
+    text-align:center;
+    cursor:pointer;
+    background:white;
+}
+
+.card:hover{
+    background:#eee;
+}
+
+.playerBox{
+    border:1px solid gray;
+    padding:8px;
+    margin-bottom:8px;
+}
+
+.card{
+    border:1px solid black;
+}
+
+.blue{
+
+    background:#3b82f6;
+
+}
+
+.red{
+
+    background:#ef4444;
+
+}
+
+.green{
+
+    background:#16a34a;
+
+}
+
+.gold{
+
+    background:#fbbf24;
+    color:black;
+
+}
+
+.purple{
+
+    background:#9333ea;
+
+}
+
+button {
+    color: black;
+    background: white;
+}

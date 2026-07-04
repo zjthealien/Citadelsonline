@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Citadels Online</title>
+
+<link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<h1>🏰 Citadels Online</h1>
+<h2>Round <span id="roundNumber">1</span></h2>
+<h2>Current Event</h2>
+
+<div id="eventCard">
+
+No event
+
+</div>
+
+<div id="gameContainer">
+
+    <div id="leftPanel">
+
+        <h2>Player</h2>
+
+        <p id="playerName">Player 1</p>
+
+        <p>💰 Gold:
+            <span id="gold">2</span>
+        </p>
+
+        <button id="gainGold">Gain Gold</button>
+
+        <button id="drawCard">Draw District</button>
+
+        <button id="nextTurn">End Turn</button>
+
+    </div>
+
+    <div id="middlePanel">
+        <h2>Choose Your Character</h2>
+        <div id="draftArea"></div>
+        <hr>
+        <h2>Your Character</h2>
+        <div id="characterCard"></div>
+        <button id="useAbility">Use Ability</button>
+
+        <h2>Your Hand</h2>
+
+        <div id="hand"></div>
+
+        <h2>Your Kingdom</h2>
+
+        <div id="kingdom"></div>
+
+    </div>
+
+    <div id="rightPanel">
+
+        <h2>Players</h2>
+
+        <div id="playerList"></div>
+
+    </div>
+
+</div>
+
+<script src="players.js"></script>
+<script src="districts.js"></script>
+<script src="ui.js"></script>
+<script src="characters.js"></script>
+<script src="events.js"></script>
+<script src="powerup.js"></script>
+<script src="game.js"></script>
+</body>
+
+</html>
